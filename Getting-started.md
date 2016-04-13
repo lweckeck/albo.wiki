@@ -1,4 +1,4 @@
-This page walkthroughs for common use cases of the albo program.
+This page contains walkthroughs for common use cases of the albo program.
 
 ## First use
 
