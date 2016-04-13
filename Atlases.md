@@ -1,4 +1,4 @@
-An atlas consists of a Nifti image, and optionally an accopanying CSV-file of the following format:
+An atlas consists of a NIfTI image and optionally an accompanying CSV-file of the following format:
 
 ```
 <pixel value>,<region name>
